@@ -560,7 +560,7 @@
       "caption": "King Ahaz said he wouldn't ask for a sign, and the LORD gave him one anyway, in a promise that a virgin would bear a son. Immanuel means God with us, and Matthew 1:23 says the name was fulfilled in Jesus. God didn't wait on a king's faith. As Advent begins, remember that He came to us first.",
       "alt": "Isaiah 7:14 (KJV): Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel. White text on a lighthouse sending a beam of light across the sea under a starry night sky.",
       "metricool_uuid": "-5894329208338430784",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-02",
@@ -577,7 +577,7 @@
       "caption": "Jesus came into Galilee preaching, and His message carries two commands, repent and believe the gospel. Repent means turn from sin, and believe means trust that Christ died for our sins and rose again, as 1 Corinthians 15:3-4 says. That's for everyone who hears Him. Which of the two have you been putting off?",
       "alt": "Mark 1:15 (KJV): And saying, The time is fulfilled, and the kingdom of God is at hand: repent ye, and believe the gospel. White text on golden rays of sunlight breaking through dark storm clouds.",
       "metricool_uuid": "-7463379441381653370",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-03",
@@ -594,7 +594,7 @@
       "caption": "Paul asks God to fill us with joy and peace as we believe, and he calls Him the God of hope. That hope comes by the power of the Holy Ghost, so we aren't left to produce it ourselves, and verse 12 says the root of Jesse is the one in whom the Gentiles trust. Christ is where our hope sits.",
       "alt": "Romans 15:13 (KJV): Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost. Dark text on pale mountains reflected in a still lake at dawn.",
       "metricool_uuid": "-7774041939673202131",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-04",
@@ -611,7 +611,7 @@
       "caption": "The first people told about the birth of Jesus were shepherds working the night shift, and they were sore afraid. The angel answered with fear not and then gave the reason, a Saviour has been born, and He is Christ the Lord. He called it good tidings of great joy to all people. That's the news we hold onto this Advent.",
       "alt": "Luke 2:11 (KJV): For unto you is born this day in the city of David a Saviour, which is Christ the Lord. White text on a teal and magenta starry sky above the curve of a planet.",
       "metricool_uuid": "-4553195150666282570",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-07",
@@ -680,6 +680,91 @@
       "alt": "John 3:16 (KJV): For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. White text on pale rays of light breaking through purple clouds at sunrise.",
       "metricool_uuid": "8479028146033347045",
       "status": "scheduled"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "John 8:12",
+      "translation": "KJV",
+      "tone": "season",
+      "kind": "encouragement",
+      "look": "sea-lighthouse-dusk",
+      "variant": 1,
+      "image": "posts/2026-12-11-john-8-12.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-11-john-8-12.jpg",
+      "caption": "Right before this, a woman's accusers leave one by one, convicted by their own conscience, and Jesus tells her to go and sin no more. Then He says who He is. He calls Himself the light of the world, and He promises that whoever follows Him won't be left in darkness. What are you still keeping out of that light?",
+      "alt": "John 8:12 (KJV): Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life. White text on a lighthouse sending a beam of light across the sea at dusk.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "James 4:17",
+      "translation": "KJV",
+      "tone": "obey",
+      "kind": "admonishment",
+      "look": "mist-ridges-blue",
+      "variant": 1,
+      "image": "posts/2026-12-14-james-4-17.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-14-james-4-17.jpg",
+      "caption": "Doing nothing can be sin. James has just corrected people who talk about spending a year in some city to make money, when they don't even know what will happen tomorrow, and then he writes this. If you already know the good you ought to do, stop saving it for later. Do it today.",
+      "alt": "James 4:17 (KJV): Therefore to him that knoweth to do good, and doeth it not, to him it is sin. Dark text on misty blue mountain ridges under a pale sun.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Matthew 1:21",
+      "translation": "KJV",
+      "tone": "season",
+      "kind": "encouragement",
+      "look": "night-pines-plum",
+      "variant": 1,
+      "image": "posts/2026-12-15-matthew-1-21.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-15-matthew-1-21.jpg",
+      "caption": "An angel tells Joseph in a dream what to name the child, and gives the reason. Jesus came to save His people from their sins, which is a far bigger rescue than we'd think to ask for at Christmas, and He did it by dying for sinners and rising again. Turn from your sin and trust Him.",
+      "alt": "Matthew 1:21 (KJV): And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. White text on a purple twilight sky with a full moon above a pine forest.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Proverbs 28:13",
+      "translation": "KJV",
+      "tone": "repent",
+      "kind": "admonishment",
+      "look": "dawn-hills-golden",
+      "variant": 1,
+      "image": "posts/2026-12-16-proverbs-28-13.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-16-proverbs-28-13.jpg",
+      "caption": "One person in this proverb hides his sins, and the other confesses them and leaves them behind. Only the second is promised mercy. Admitting it isn't the whole job, since confessing comes paired with forsaking, so quit covering for yourself and take it to the God who, according to 1 John 1:9, is faithful and just to forgive.",
+      "alt": "Proverbs 28:13 (KJV): He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy. White text on a golden sunrise over layered dark hills.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "John 14:27",
+      "translation": "KJV",
+      "tone": "comfort",
+      "kind": "encouragement",
+      "look": "lake-twilight",
+      "variant": 1,
+      "image": "posts/2026-12-17-john-14-27.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-17-john-14-27.jpg",
+      "caption": "Jesus says this to His disciples on the night He is arrested, knowing full well what's ahead, and He still has peace to give them. It isn't the kind the world hands out. If something has your heart troubled today, read John 14 from the top, where He opens with those same words. Then take Him at His word.",
+      "alt": "John 14:27 (KJV): Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid. White text on dark mountains reflected in a still lake at twilight.",
+      "metricool_uuid": null,
+      "status": "pending"
     }
   ]
 }
