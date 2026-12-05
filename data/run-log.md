@@ -53,3 +53,11 @@ One short entry per run of the weekly Instagram task, newest last.
 - checks: Luke 2:11 look swapped once (night-pines-plum reuse rule); captions needed 1 rewrite pass (contraction and "lean on" warnings); none skipped.
 - Metricool: 5 created and verified (date, text, media, Instagram only, not draft). add_repo tool not available; repo already in scope. December holds 8 posts of 20 cap.
 - repo: 2b22ceb (posts), plus status commit.
+
+## 2026-12-05 04:31 ET | OK | schedule
+- Planned 2026-12-11, 14, 15, 16, 17. Verses: John 8:12, Jas 4:17, Matt 1:21, Prov 28:13, John 14:27. Looks: sea-lighthouse-dusk, mist-ridges-blue, night-pines-plum, dawn-hills-golden, lake-twilight.
+- Log fix: Dec 1-4 posts marked published (Metricool shows them published).
+- checks: John 8:12 and Prov 28:13 captions needed 1 rewrite (card-phrase and no-long-sentence warnings); others passed first run; none skipped.
+- Metricool: 5 created and verified (date, text, media, Instagram only, not draft). December holds 13 posts of 20 cap.
+- add_repo tool not available; repo already in scope.
+- repo: 62da9d9 (posts), plus status commit.
