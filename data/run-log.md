@@ -61,3 +61,11 @@ One short entry per run of the weekly Instagram task, newest last.
 - Metricool: 5 created and verified (date, text, media, Instagram only, not draft). December holds 13 posts of 20 cap.
 - add_repo tool not available; repo already in scope.
 - repo: 62da9d9 (posts), plus status commit.
+
+## 2026-12-12 04:35 ET | OK | schedule
+- Planned 2026-12-18, 21, 22, 23, 24. Verses: Phil 2:14, John 1:14, 1 Tim 1:15, Rom 12:18, John 1:12. Looks: boho-terracotta, night-pines-aurora, sea-lighthouse-storm, mist-ridges-sage, dawn-hills-rose.
+- Log fix: Dec 7-11 posts marked published (Metricool shows them published).
+- checks: John 1:14 rewritten once, Rom 12:18 twice (opener fail, no long sentence); none skipped.
+- Metricool: 5 created and verified (date, text, media, Instagram only, not draft). December holds 18 posts of 20 cap.
+- add_repo tool not available; repo already in scope.
+- repo: 44cacba (posts), plus status commit.
