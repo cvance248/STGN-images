@@ -628,7 +628,7 @@
       "caption": "Peter gives this as a command, so humbling ourselves is a choice we make, and it won't happen on its own. Verse 5 says why it matters, since God resists the proud and gives grace to the humble. The lifting up comes in due time, on His schedule. Where are you still pushing to be noticed?",
       "alt": "1 Peter 5:6 (KJV): Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time. White text on dark slate with a thin gold border.",
       "metricool_uuid": "1044802030538805126",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-08",
@@ -645,7 +645,7 @@
       "caption": "Where do we go when everything feels like it's shaking? The psalm answers with who God is, our refuge and strength, and verse 2 follows with the worst case, the earth removed and mountains carried into the sea. The writer still says we will not fear. That rests on God being a present help, so take it to Him when you can't steady yourself.",
       "alt": "Psalm 46:1 (KJV): God is our refuge and strength, a very present help in trouble. Dark text on layers of misty green pine trees with soft rays of light.",
       "metricool_uuid": "9182534088737966558",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-09",
@@ -662,7 +662,7 @@
       "caption": "Jesus gives love a test here, and keeping His commandments is how it shows. He doesn't ask for a feeling. A few verses later He promises another Comforter, the Spirit of truth, who dwells with us and will be in us, so the command doesn't come without help. Pick one thing He has told us to do in the Word and do it today.",
       "alt": "John 14:15 (KJV): If ye love me, keep my commandments. Dark text on pale sand dunes under a blue sky.",
       "metricool_uuid": "-4954869559668027766",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-10",
@@ -679,7 +679,7 @@
       "caption": "Nobody is left out of the word whosoever. It covers anyone who believes in Him, and the verse says they won't perish. Verse 14 says the Son of man must be lifted up, and that points to the cross, where Christ died for our sins before He rose again. God gave His Son for a perishing world. Believe Him today.",
       "alt": "John 3:16 (KJV): For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. White text on pale rays of light breaking through purple clouds at sunrise.",
       "metricool_uuid": "8479028146033347045",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-11",
@@ -696,7 +696,7 @@
       "caption": "Right before this, a woman's accusers leave one by one, convicted by their own conscience, and Jesus tells her to go and sin no more. Then He says who He is. He calls Himself the light of the world, and He promises that whoever follows Him won't be left in darkness. What are you still keeping out of that light?",
       "alt": "John 8:12 (KJV): Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life. White text on a lighthouse sending a beam of light across the sea at dusk.",
       "metricool_uuid": "5449320928989234519",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-14",
@@ -765,6 +765,91 @@
       "alt": "John 14:27 (KJV): Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid. White text on dark mountains reflected in a still lake at twilight.",
       "metricool_uuid": "-8170093337074710354",
       "status": "scheduled"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Philippians 2:14",
+      "translation": "KJV",
+      "tone": "obey",
+      "kind": "admonishment",
+      "look": "boho-terracotta",
+      "variant": 1,
+      "image": "posts/2026-12-18-philippians-2-14.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-18-philippians-2-14.jpg",
+      "caption": "Paul says all things, so the dull jobs and the ones we think somebody else should be doing are in there too. The next verse gives the reason, that we'd shine as lights in a crooked and perverse nation. People hear how we talk while we work. Do the next thing on your list without complaining about it.",
+      "alt": "Philippians 2:14 (KJV): Do all things without murmurings and disputings. Dark text on warm terracotta and gold arches on cream.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "John 1:14",
+      "translation": "KJV",
+      "tone": "season",
+      "kind": "encouragement",
+      "look": "night-pines-aurora",
+      "variant": 1,
+      "image": "posts/2026-12-21-john-1-14.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-21-john-1-14.jpg",
+      "caption": "John starts this chapter by saying the Word was God and that all things were made by Him. Thirteen verses later that same Word is made flesh and living among the people He made, where they could behold His glory. He came that close, and in verse 16 John says we've received of His fulness. Worship Him for it this week.",
+      "alt": "John 1:14 (KJV): And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth. White text on a green northern lights sky over a dark pine forest.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "1 Timothy 1:15",
+      "translation": "KJV",
+      "tone": "gospel",
+      "kind": "encouragement",
+      "look": "sea-lighthouse-storm",
+      "variant": 1,
+      "image": "posts/2026-12-22-1-timothy-1-15.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-22-1-timothy-1-15.jpg",
+      "caption": "Two verses back Paul calls himself a blasphemer and a persecutor, and here he writes \"I am chief\" in the present tense. Verse 16 says the mercy he got is a pattern for people who'd believe later, so your past doesn't put you out of reach. Christ died for sinners and rose again. Repent and believe, because sinners are who He came for.",
+      "alt": "1 Timothy 1:15 (KJV): This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief. White text on a lighthouse on a rocky shore under a stormy sky with golden light on the horizon.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Romans 12:18",
+      "translation": "KJV",
+      "tone": "love",
+      "kind": "admonishment",
+      "look": "mist-ridges-sage",
+      "variant": 1,
+      "image": "posts/2026-12-23-romans-12-18.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-23-romans-12-18.jpg",
+      "caption": "Paul gives this command with a limit built into it. Some people won't make peace no matter what we do, but whatever lieth in us is still our job. With family together this week, that could mean leaving an old argument closed or being the first one to apologize, even when it stings. Verse 19 also leaves vengeance with God.",
+      "alt": "Romans 12:18 (KJV): If it be possible, as much as lieth in you, live peaceably with all men. Dark text on misty green mountain ridges under a pale sun.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "John 1:12",
+      "translation": "KJV",
+      "tone": "hope",
+      "kind": "encouragement",
+      "look": "dawn-hills-rose",
+      "variant": 1,
+      "image": "posts/2026-12-24-john-1-12.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-24-john-1-12.jpg",
+      "caption": "Verse 11 says Jesus came to His own and they didn't receive Him. Then the word but changes things, because anyone who does receive Him, by believing on His name, is given power to become a child of God. Verse 13 says that birth is of God, so no family line can hand it to you. On Christmas Eve, have you received Him?",
+      "alt": "John 1:12 (KJV): But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name. White text on a pink and peach sunrise over layered blue hills.",
+      "metricool_uuid": null,
+      "status": "pending"
     }
   ]
 }
