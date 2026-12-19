@@ -713,7 +713,7 @@
       "caption": "Doing nothing can be sin. James has just corrected people who talk about spending a year in some city to make money, when they don't even know what will happen tomorrow, and then he writes this. If you already know the good you ought to do, stop saving it for later. Do it today.",
       "alt": "James 4:17 (KJV): Therefore to him that knoweth to do good, and doeth it not, to him it is sin. Dark text on misty blue mountain ridges under a pale sun.",
       "metricool_uuid": "2880418802316624144",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-15",
@@ -730,7 +730,7 @@
       "caption": "An angel tells Joseph in a dream what to name the child, and gives the reason. Jesus came to save His people from their sins, which is a far bigger rescue than we'd think to ask for at Christmas, and He did it by dying for sinners and rising again. Turn from your sin and trust Him.",
       "alt": "Matthew 1:21 (KJV): And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. White text on a purple twilight sky with a full moon above a pine forest.",
       "metricool_uuid": "2347857619706531627",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-16",
@@ -747,7 +747,7 @@
       "caption": "One person in this proverb hides his sins, and the other confesses them and leaves them behind. Only the second is promised mercy. Admitting it isn't the whole job, since confessing comes paired with forsaking, so quit covering for yourself and take it to the God who, according to 1 John 1:9, is faithful and just to forgive.",
       "alt": "Proverbs 28:13 (KJV): He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy. White text on a golden sunrise over layered dark hills.",
       "metricool_uuid": "4854736669826369808",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-17",
@@ -764,7 +764,7 @@
       "caption": "Jesus says this to His disciples on the night He is arrested, knowing full well what's ahead, and He still has peace to give them. It isn't the kind the world hands out. If something has your heart troubled today, read John 14 from the top, where He opens with those same words. Then take Him at His word.",
       "alt": "John 14:27 (KJV): Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid. White text on dark mountains reflected in a still lake at twilight.",
       "metricool_uuid": "-8170093337074710354",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-18",
@@ -781,7 +781,7 @@
       "caption": "Paul says all things, so the dull jobs and the ones we think somebody else should be doing are in there too. The next verse gives the reason, that we'd shine as lights in a crooked and perverse nation. People hear how we talk while we work. Do the next thing on your list without complaining about it.",
       "alt": "Philippians 2:14 (KJV): Do all things without murmurings and disputings. Dark text on warm terracotta and gold arches on cream.",
       "metricool_uuid": "2046021170873845984",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2026-12-21",
@@ -850,6 +850,91 @@
       "alt": "John 1:12 (KJV): But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name. White text on a pink and peach sunrise over layered blue hills.",
       "metricool_uuid": "-1847060321799879380",
       "status": "scheduled"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "1 John 4:10",
+      "translation": "KJV",
+      "tone": "love",
+      "kind": "encouragement",
+      "look": "night-pines-midnight",
+      "variant": 2,
+      "image": "posts/2026-12-25-1-john-4-10.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-25-1-john-4-10.jpg",
+      "caption": "Propitiation is an old word for the sacrifice that turns away God's wrath, and John says God supplied it Himself out of love. Verse 9 says the Father sent His only begotten Son into the world so that we might live through Him. We didn't make the first move. Christ died for our sins, so thank Him for it today.",
+      "alt": "1 John 4:10 (KJV): Herein is love, not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins. White text on a starry night sky with a crescent moon above a pine forest.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Luke 9:23",
+      "translation": "KJV",
+      "tone": "obey",
+      "kind": "admonishment",
+      "look": "paper-parchment",
+      "variant": 2,
+      "image": "posts/2026-12-28-luke-9-23.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2026-12-28-luke-9-23.jpg",
+      "caption": "What does following Jesus cost? He says to deny ourselves and take up our cross, and the word daily is right there in the verse. Just before this He tells the disciples He must suffer many things and be slain, then be raised the third day, so He isn't asking us to go where He hasn't gone first. Deny yourself one thing today and follow Him.",
+      "alt": "Luke 9:23 (KJV): And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me. Dark text on warm aged paper with a thin border.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Lamentations 3:22-23",
+      "translation": "KJV",
+      "tone": "comfort",
+      "kind": "encouragement",
+      "look": "dawn-hills-violet",
+      "variant": 2,
+      "image": "posts/2027-01-01-lamentations-3-22-23.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-01-lamentations-3-22-23.jpg",
+      "caption": "The writer says this right after calling his affliction wormwood and gall, so it doesn't come from a comfortable place. He says he recalls it to mind and therefore has hope, and the reason he gives is the LORD's mercies, which fail not and are new every morning. Start the year there. Read the whole third chapter this week.",
+      "alt": "Lamentations 3:22-23 (KJV): It is of the LORD’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness. White text on a purple and orange sunrise over layered hills.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Romans 10:9",
+      "translation": "KJV",
+      "tone": "gospel",
+      "kind": "encouragement",
+      "look": "forest-fog-emerald",
+      "variant": 1,
+      "image": "posts/2027-01-04-romans-10-9.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-04-romans-10-9.jpg",
+      "caption": "The resurrection is named outright here, so the gospel Paul preaches includes a Christ who rose, and he says to believe that in the heart. Confessing Him as Lord with the mouth goes with it. Verse 11 adds that whosoever believeth on Him won't be ashamed, and verse 12 says that covers Jew and Greek alike. Repent and call on Him today.",
+      "alt": "Romans 10:9 (KJV): That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. White text on deep green pine forest in fog with pale rays of light.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "1 Corinthians 10:12",
+      "translation": "KJV",
+      "tone": "humble",
+      "kind": "admonishment",
+      "look": "mist-ridges-rose",
+      "variant": 1,
+      "image": "posts/2027-01-05-1-corinthians-10-12.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-05-1-corinthians-10-12.jpg",
+      "caption": "Paul has just walked through Israel in the wilderness, the ones who tempted Christ and murmured and were destroyed, and he says it was all written for our admonition. So this warning is aimed at the person who feels sure of standing. Verse 13 gives the other half, that God is faithful and makes a way to escape. Find the temptation you think you've beaten. Guard it today.",
+      "alt": "1 Corinthians 10:12 (KJV): Wherefore let him that thinketh he standeth take heed lest he fall. Dark text on misty pink and purple mountain ridges under a pale sun.",
+      "metricool_uuid": null,
+      "status": "pending"
     }
   ]
 }
