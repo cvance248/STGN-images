@@ -69,3 +69,10 @@ One short entry per run of the weekly Instagram task, newest last.
 - Metricool: 5 created and verified (date, text, media, Instagram only, not draft). December holds 18 posts of 20 cap.
 - add_repo tool not available; repo already in scope.
 - repo: 44cacba (posts), plus status commit.
+
+## 2026-12-19 04:31 ET | OK | schedule
+- Planned 2026-12-25, 28, 2027-01-01, 04, 05 (12-29 skipped: December cap of 20). Verses: 1 John 4:10, Luke 9:23, Lam 3:22-23, Rom 10:9, 1 Cor 10:12. Looks: night-pines-midnight, paper-parchment, dawn-hills-violet, forest-fog-emerald, mist-ridges-rose.
+- Log fix: Dec 14-18 posts marked published (Metricool shows them published).
+- checks: 1 John 4:10, Rom 10:9, 1 Cor 10:12 rewritten once or twice (verbatim-repeat, length, sentence-length); Luke 9:23 and Rom 10:9 looks swapped once (20-post reuse rule); none skipped.
+- Metricool: 5 created and verified (date, text, media, Instagram only, not draft). add_repo tool not available; repo already in scope. December holds 20 of 20 cap; January holds 3.
+- repo: 8377172 (posts), plus status commit.
