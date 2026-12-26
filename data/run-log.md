@@ -76,3 +76,8 @@ One short entry per run of the weekly Instagram task, newest last.
 - checks: 1 John 4:10, Rom 10:9, 1 Cor 10:12 rewritten once or twice (verbatim-repeat, length, sentence-length); Luke 9:23 and Rom 10:9 looks swapped once (20-post reuse rule); none skipped.
 - Metricool: 5 created and verified (date, text, media, Instagram only, not draft). add_repo tool not available; repo already in scope. December holds 20 of 20 cap; January holds 3.
 - repo: 8377172 (posts), plus status commit.
+
+## 2026-12-26 04:35 ET | SKIPPED | schedule
+- Nothing to add: posts already logged through 2027-01-05 (10 days ahead, limit 8).
+- Log fix: Dec 21-25 posts marked published (Metricool shows them published). Upcoming in Metricool: Dec 28, Jan 1, 4, 5 (all scheduled, none overdue).
+- Metricool: no posts created. add_repo tool not available; repo already in scope.
