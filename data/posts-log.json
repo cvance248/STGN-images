@@ -883,7 +883,7 @@
       "caption": "What does following Jesus cost? He says to deny ourselves and take up our cross, and the word daily is right there in the verse. Just before this He tells the disciples He must suffer many things and be slain, then be raised the third day, so He isn't asking us to go where He hasn't gone first. Deny yourself one thing today and follow Him.",
       "alt": "Luke 9:23 (KJV): And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me. Dark text on warm aged paper with a thin border.",
       "metricool_uuid": "-9143701417659839222",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2027-01-01",
@@ -900,7 +900,7 @@
       "caption": "The writer says this right after calling his affliction wormwood and gall, so it doesn't come from a comfortable place. He says he recalls it to mind and therefore has hope, and the reason he gives is the LORD's mercies, which fail not and are new every morning. Start the year there. Read the whole third chapter this week.",
       "alt": "Lamentations 3:22-23 (KJV): It is of the LORD’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness. White text on a purple and orange sunrise over layered hills.",
       "metricool_uuid": "6391222695334661209",
-      "status": "scheduled"
+      "status": "published"
     },
     {
       "date": "2027-01-04",
@@ -935,6 +935,91 @@
       "alt": "1 Corinthians 10:12 (KJV): Wherefore let him that thinketh he standeth take heed lest he fall. Dark text on misty pink and purple mountain ridges under a pale sun.",
       "metricool_uuid": "-8164569877192750831",
       "status": "scheduled"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Psalm 121:1-2",
+      "translation": "KJV",
+      "tone": "trust",
+      "kind": "encouragement",
+      "look": "lake-dawn",
+      "variant": 2,
+      "image": "posts/2027-01-06-psalm-121-1-2.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-06-psalm-121-1-2.jpg",
+      "caption": "The writer looks at the hills and then answers his own question, because his help is the LORD who made heaven and earth. Verses 3 and 4 say the One who keeps us will not slumber or sleep. When the worries get loud, we can hand them to Someone who stays awake. Read the whole psalm today. It's only eight verses.",
+      "alt": "Psalm 121:1-2 (KJV): I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth. Dark text on pale mountains reflected in a still lake at dawn.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Colossians 3:23",
+      "translation": "KJV",
+      "tone": "obey",
+      "kind": "admonishment",
+      "look": "paper-linen",
+      "variant": 2,
+      "image": "posts/2027-01-07-colossians-3-23.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-07-colossians-3-23.jpg",
+      "caption": "Paul wrote this to servants, and in verse 22 he tells them not to work only when the boss is watching, as menpleasers. Verse 24 gives the reason, that the One they serve is the Lord Christ. Whatever job nobody checks is the one this verse is after. We don't get to coast on it. Do it heartily, as if He were standing right there.",
+      "alt": "Colossians 3:23 (KJV): And whatsoever ye do, do it heartily, as to the Lord, and not unto men. Dark text on pale linen paper with a thin navy border.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "John 14:6",
+      "translation": "KJV",
+      "tone": "gospel",
+      "kind": "encouragement",
+      "look": "rays-storm-gold",
+      "variant": 2,
+      "image": "posts/2027-01-08-john-14-6.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-08-john-14-6.jpg",
+      "caption": "Thomas asks in verse 5 how anyone can know the way, and Jesus doesn't give him directions. He says He is the way, the truth, and the life, and that no man comes to the Father except by Him. Christ died for sinners and was raised from the dead. Come to Him today and leave your sin behind.",
+      "alt": "John 14:6 (KJV): Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me. White text on golden rays of sunlight breaking through dark storm clouds.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-11",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "Proverbs 4:23",
+      "translation": "KJV",
+      "tone": "warn",
+      "kind": "admonishment",
+      "look": "watercolor-meadow",
+      "variant": 1,
+      "image": "posts/2027-01-11-proverbs-4-23.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-11-proverbs-4-23.jpg",
+      "caption": "A father is talking to his son here, and the very next verses are about the mouth and the eyes, with verse 24 saying to put away a froward mouth and verse 25 saying to look straight ahead. Guarding the heart shows up in what we say and what we watch, because it doesn't stay hidden. Honestly, what have you let in this week?",
+      "alt": "Proverbs 4:23 (KJV): Keep thy heart with all diligence; for out of it are the issues of life. Dark text on soft green and gold watercolor washes on cream paper.",
+      "metricool_uuid": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "ref": "2 Timothy 1:7",
+      "translation": "KJV",
+      "tone": "courage",
+      "kind": "encouragement",
+      "look": "nebula-violet",
+      "variant": 1,
+      "image": "posts/2027-01-12-2-timothy-1-7.jpg",
+      "image_url": "https://raw.githubusercontent.com/cvance248/STGN-images/main/posts/2027-01-12-2-timothy-1-7.jpg",
+      "caption": "Timothy is told in verse 6 to stir up the gift of God, and in verse 8 not to be ashamed of the testimony of our Lord. Fear is what Paul is answering. God has given us power and a sound mind instead, so we can speak up about Christ this week, and we don't have to wait to feel brave.",
+      "alt": "2 Timothy 1:7 (KJV): For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind. White text on a violet and blue starry sky above the curve of a planet.",
+      "metricool_uuid": null,
+      "status": "pending"
     }
   ]
 }
