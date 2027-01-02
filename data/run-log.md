@@ -81,3 +81,10 @@ One short entry per run of the weekly Instagram task, newest last.
 - Nothing to add: posts already logged through 2027-01-05 (10 days ahead, limit 8).
 - Log fix: Dec 21-25 posts marked published (Metricool shows them published). Upcoming in Metricool: Dec 28, Jan 1, 4, 5 (all scheduled, none overdue).
 - Metricool: no posts created. add_repo tool not available; repo already in scope.
+
+## 2027-01-02 04:31 ET | PROBLEM | schedule
+- Planned 2027-01-06, 07, 08, 11, 12. Verses: Ps 121:1-2, Col 3:23, John 14:6, Prov 4:23, 2 Tim 1:7. Looks: lake-dawn, paper-linen, rays-storm-gold, watercolor-meadow, nebula-violet.
+- Log fix: Dec 28 and Jan 1 posts marked published.
+- checks: John 14:6 rewritten twice (verbatim repeat); others once for short-sentence and contraction warnings; none skipped.
+- Metricool: Jan 6 and Jan 7 created and verified. Auto mode blocked the third createScheduledPost (Jan 8); Jan 8, 11, 12 stay pending. add_repo tool not available; repo already in scope.
+- repo: 8dc8622 (posts), plus status commit.
